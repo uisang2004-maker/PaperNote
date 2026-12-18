@@ -7,6 +7,7 @@
 | 날짜 | 논문 | 학회 | 주제 | 정리 |
 |---|---|---|---|---|
 | 2026-12-07 | Handling Korean Out-of-Vocabulary Words with Phoneme Representation Learning | PAKDD 2025 | 한국어 OOV, 음소 표현 | [노트](notes/2025-PAKDD-KOPL.md) |
+| 2026-12-18 | Distributed Representations of Words and Phrases and their Compositionality | NeurIPS 2013 | 단어 임베딩, Skip-gram, 네거티브 샘플링 | [노트](notes/2013-NeurIPS-Word2Vec.md) (작성 중) |
 
 ## 정리 방식
 
